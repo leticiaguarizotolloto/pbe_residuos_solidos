@@ -1,0 +1,191 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Gestão de Resíduos Sólidos",
+  "collectionId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "dateExported": "2026-12-01T15:50:00.000Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "f1111111-1111-1111-1111-111111111111",
+      "name": "Usuários",
+      "containerId": "",
+      "created": "2026-12-01T15:50:00.000Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "f2222222-2222-2222-2222-222222222222",
+      "name": "Ocorrências",
+      "containerId": "",
+      "created": "2026-12-01T15:50:00.000Z",
+      "sortNum": 20000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "r1000001-0000-0000-0000-000000000001",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f1111111-1111-1111-1111-111111111111",
+      "name": "Cadastrar Usuário",
+      "url": "http://localhost:3000/usuarios",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Carlos Mendes\",\n  \"email\": \"carlos.mendes@email.com\",\n  \"senha\": \"senha123\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "r1000002-0000-0000-0000-000000000002",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f1111111-1111-1111-1111-111111111111",
+      "name": "Listar Usuários",
+      "url": "http://localhost:3000/usuarios",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "r1000003-0000-0000-0000-000000000003",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f1111111-1111-1111-1111-111111111111",
+      "name": "Atualizar Usuário",
+      "url": "http://localhost:3000/usuarios/1",
+      "method": "PUT",
+      "sortNum": 30000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Maria Oliveira Santos\",\n  \"email\": \"maria.oliveira@email.com\",\n  \"senha\": \"novaSenha123\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "r1000004-0000-0000-0000-000000000004",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f1111111-1111-1111-1111-111111111111",
+      "name": "Excluir Usuário",
+      "url": "http://localhost:3000/usuarios/4",
+      "method": "DELETE",
+      "sortNum": 40000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "r1000005-0000-0000-0000-000000000005",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f1111111-1111-1111-1111-111111111111",
+      "name": "Login Usuário",
+      "url": "http://localhost:3000/login",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"maria.oliveira@email.com\",\n  \"senha\": \"senha123\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "r2000001-0000-0000-0000-000000000001",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f2222222-2222-2222-2222-222222222222",
+      "name": "Cadastrar Ocorrência",
+      "url": "http://localhost:3000/ocorrencias",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"usuarioId\": 1,\n  \"local\": \"Rua das Flores, 250\",\n  \"tipoResiduo\": \"Plástico\",\n  \"nivelRisco\": \"Medio\",\n  \"status\": \"Novo\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "r2000002-0000-0000-0000-000000000002",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f2222222-2222-2222-2222-222222222222",
+      "name": "Listar Ocorrências",
+      "url": "http://localhost:3000/ocorrencias",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "r2000003-0000-0000-0000-000000000003",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f2222222-2222-2222-2222-222222222222",
+      "name": "Atualizar Ocorrência",
+      "url": "http://localhost:3000/ocorrencias/1",
+      "method": "PUT",
+      "sortNum": 30000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"usuarioId\": 1,\n  \"local\": \"Avenida Osmar Contato, 120\",\n  \"tipoResiduo\": \"Eletrônico\",\n  \"nivelRisco\": \"Alto\",\n  \"status\": \"Tratado\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "r2000004-0000-0000-0000-000000000004",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f2222222-2222-2222-2222-222222222222",
+      "name": "Excluir Ocorrência",
+      "url": "http://localhost:3000/ocorrencias/1",
+      "method": "DELETE",
+      "sortNum": 40000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "r2000005-0000-0000-0000-000000000005",
+      "colId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "containerId": "f2222222-2222-2222-2222-222222222222",
+      "name": "Resumo Ocorrências Tratadas",
+      "url": "http://localhost:3000/ocorrencias/resumo",
+      "method": "GET",
+      "sortNum": 50000,
+      "created": "2026-12-01T15:50:00.000Z",
+      "modified": "2026-12-01T15:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    }
+  ],
+  "ref": "gestao-residuos-solidos-v1"
+}
